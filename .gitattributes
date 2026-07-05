@@ -1,0 +1,10 @@
+# Normalize line endings: LF in the repository for all text files
+* text=auto eol=lf
+
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+
+# Binary assets (never normalize)
+*.bak  binary
+*.bson binary

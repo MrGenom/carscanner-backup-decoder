@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Private / personal data — never publish (contains VIN & full car config)
+_local/
+
+# Car Scanner backups and decoded outputs
+*.bak
+*.bson
+coding.txt
+coding.json
+coding.hex
